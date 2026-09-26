@@ -3,6 +3,15 @@ title: "Research"
 title-block-banner: true
 ---
 
+#### [Simple Low-Overhead Communication-Efficient String Reconciliation and Edit Distance](https://arxiv.org/abs/2608.19149)
+Michael T. Goodrich, Gonzalo Navarro, Claire A. To  
+[The 33rd International Symposium on String Processing and Information Retrieval (SPIRE 2026)](https://sites.google.com/view/spire-2026/home)  
+In practical applications like database synchronization, file updates, and DNA sequence comparison, two parties named Alice and Bob often hold massive strings and need to determine their degree of similarity without retransmitting the entire dataset. Addressing this distributed string reconciliation challenge, the paper presents low-overhead, communication-efficient algorithms that allow them to determine their edit distance and recover their differences.  
+[Paper](/research/string_recon_spire26_paper.pdf) | 
+[Slides](/research/string_recon_spire26_slides.pdf)
+
+---
+
 #### [Entropy-Bounded Computational Geometry Made Easier and Sensitive to Sortedness](https://arxiv.org/abs/2508.20489)
 David Eppstein, Michael T. Goodrich, Abraham M. Illickan, Claire A. To  
 [The 37th Canadian Conference on Computational Geometry (CCCG 2025)](https://sites.google.com/view/cccgwads-2025/cccg-2025)  
